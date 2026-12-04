@@ -24,17 +24,11 @@ nav {
    COLOURS - change them here and the whole site updates
    ===================================================== */
 :root {
-  --main-colour: #F8DE7E;
-  /* jasmine yellow - header, footer */
-  --accent-colour: #EEDC82;
-  /*soft yellow - navigation bar */
-  --background: #fbfaf6;
-  /* page background */
-  --text-colour: #06413D;
-  /* normal text */
-  --light-text: #06413D;
-  /* text on green areas */
-}
+  --main-colour: #2f5d50;    /* eucalyptus green - header, footer */
+  --accent-colour: #e8b931;  /* wattle yellow - navigation bar */
+  --background: #fbfaf6;     /* page background */
+  --text-colour: #222222;    /* normal text */
+  --light-text: #ffffff;     /* text on green areas */
 
 /* =====================================================
    BASIC PAGE SETUP
