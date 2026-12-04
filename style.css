@@ -24,9 +24,9 @@ nav {
    COLOURS - change them here and the whole site updates
    ===================================================== */
 :root {
-  --main-colour: #06413D;
+  --main-colour: #F8DE7E;
   /* eucalyptus green - header, footer */
-  --accent-colour: ##EEDC82;
+  --accent-colour: #EEDC82;
   /*soft yellow - navigation bar */
   --background: #fbfaf6;
   /* page background */
