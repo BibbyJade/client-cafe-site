@@ -217,6 +217,7 @@ tr:hover {
   footer {
     background-color: #EEDC82;
     color: var(--main-colour);
+    text colour: --text-colour
     line-height: .4;
     text-align: center;
     padding: 4px;}
