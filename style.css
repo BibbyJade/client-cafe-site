@@ -25,7 +25,7 @@ nav {
    ===================================================== */
 :root {
   --main-colour: #F8DE7E;
-  /* eucalyptus green - header, footer */
+  /* jasmine yellow - header, footer */
   --accent-colour: #EEDC82;
   /*soft yellow - navigation bar */
   --background: #fbfaf6;
@@ -99,7 +99,7 @@ header {
 nav {
   margin-top: 0;
   margin-bottom: 0;
-  background-color: var(--accent-colour);
+  background-color:#EEDC82
 }
 
 nav ul {
