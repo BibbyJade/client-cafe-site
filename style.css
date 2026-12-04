@@ -26,8 +26,8 @@ nav {
 :root {
   --main-colour: #06413D;
   /* eucalyptus green - header, footer */
-  --accent-colour: #abc5ae;
-  /* muted sage - navigation bar */
+  --accent-colour: ##EEDC82;
+  /*soft yellow - navigation bar */
   --background: #fbfaf6;
   /* page background */
   --text-colour: #06413D;
@@ -215,7 +215,7 @@ tr:hover {
    FOOTER
    ===================================================== */
   footer {
-    background-color: #abc5ae;
+    background-color: #EEDC82;
     color: var(--main-colour);
     line-height: .4;
     text-align: center;
